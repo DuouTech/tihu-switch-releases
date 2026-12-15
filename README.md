@@ -1,32 +1,29 @@
-# Tihu-Switch 官方二进制发行
+# Tihu-Switch 官方下载
 
-2026-11-17 验证快照：[Tihu-Switch 1.0.4](https://github.com/DuouTech/tihu-switch-releases/releases/tag/v1.0.4)，Windows x64 当前用户级安装包。
+**[Tihu-Switch 1.3.0](https://github.com/DuouTech/tihu-switch-releases/releases/tag/v1.3.0)** · Windows x64 · 当前用户安装
 
-- [国内下载 CNB](https://cnb.cool/duoutech/tihu-switch/-/releases/latest/download/Tihu-Switch_x64-setup.exe)
-- [海外下载 GitHub](https://github.com/DuouTech/tihu-switch-releases/releases/latest/download/Tihu-Switch_x64-setup.exe)
-- 文件：`Tihu-Switch_1.0.4_x64-setup.exe`，15,625,982 字节。
-- SHA256：`b062a9a604c281b2ee0355b5d2021ac505921267444f407001b55e3f14a3468d`。
+[国内下载（CNB）](https://cnb.cool/duoutech/tihu-switch/-/releases/latest/download/Tihu-Switch_x64-setup.exe) · [GitHub 下载](https://github.com/DuouTech/tihu-switch-releases/releases/latest/download/Tihu-Switch_x64-setup.exe) · [历史版本](https://github.com/DuouTech/tihu-switch-releases/releases)
 
-两平台分发同一份已签名安装器，保留原始 `.sig`、`SHA256SUMS`、版本说明和许可文件。GitHub 为正式发布主源，CNB 为国内下载镜像；不要把 Source code 压缩包或临时附件 URL 当作安装器。
+授权中心支持分组排序和隐藏。应用页可按渠道管理多份 CLI。本版还修复了旧数据库升级、Antigravity 登录、分支会话重复统计和连续保存配置的问题。
 
-客户端仍使用原有 [stable 更新清单](https://raw.githubusercontent.com/DuouTech/tihu-switch-releases/main/channels/stable/latest.json)及本品牌独立公钥。本次仅调整官网下载和发布镜像，Tauri/minisign 更新签名不等于 Windows Authenticode 发布者签名。
+## 升级
 
-Tihu-Switch 保留独立应用身份、已有资料和协议。1.0.4 / 4.6.3 的升级及两品牌配置交接说明以各自正式 Release 为准；不要依据旧版本说明覆盖用户配置。
+- 已安装的用户可以从「设置 → 关于」检查更新。手动升级前请退出本地路由，保持原安装目录，保留 `.tihu-switch` 资料。
+- Tihu-Switch 使用独立的数据目录、`tihu-switch://` 协议和默认路由端口 15723。两款产品共用一台电脑时，先退出或释放原有路由，再在另一款产品中启用对应配置。保存配置后仍需手动启用。
+- 通过「快速配置」接入时，先选择应用，填入平台地址和自己的 API Key，获取模型并检测。检测可能产生费用。保存后需手动启用。[平台接入指南](https://api.tihujianzhi.com/buy/keys#guide)
 
-本仓库仅包含二进制发行相关资料和镜像维护工具，不包含应用私有源码、用户数据或密钥。保留 CC Switch 作者版权、MIT 许可与第三方署名。
+## 核对安装包
 
-## 发布维护
+上方的两个固定下载入口会随正式版更新。以下校验值对应 [Tihu-Switch_1.3.0_x64-setup.exe](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.3.0/Tihu-Switch_1.3.0_x64-setup.exe)，文件大小为 16,980,080 字节。
 
-CNB [同步分支](https://cnb.cool/duoutech/tihu-switch/-/tree/codex/github-release-sync)已提供每 30 分钟检查 GitHub 最新正式版与 stable 清单的配置；使用 CNB 自带的任务临时令牌，不依赖 GitHub Actions。仅在版本、平台、大小、SHA256、原始签名均匹配后补齐附件。同名资产冲突会失败，不覆盖或删除公开版本。
+`SHA256 922dbf71de38f3e0f139c95a19d4429e68467c6cf5d42d826944064d6d618b97`
 
-官网使用永久链接，后续正常发布无需修改官网；同步失败时 CNB 保留上一个完整正式版。可用该分支的 `api_trigger` 手动执行，或以仅限本仓库 `repo-release:rw` 的安全凭据运行 `python sync_cnb.py --product tihu-switch --verify-downloads --report verified-release.json`。令牌通过 `CNB_TOKEN` 环境变量注入，不写入脚本、日志或仓库。
+本版安装器和签名已通过公开下载核验。客户端使用独立的 Tauri 更新公钥和 [stable 清单](https://raw.githubusercontent.com/DuouTech/tihu-switch-releases/main/channels/stable/latest.json) 验签。安装器未附 Windows Authenticode 发布者证书。
 
-2026-11-16 验证：手动 CNB 流水线已成功，现有安装器跳过，缺失附件已补齐且双源匿名下载哈希一致。定时任务同步接口要求 Master 及以上角色，当前 Developer 角色被拒绝；定时启用尚未验收，不宣称全自动运行。
+## 发行文件
 
-## 永久链接与任务状态（2026-11-17）
+GitHub 是正式发行源，CNB 每 30 分钟检查新版本。[查看镜像任务](https://cnb.cool/duoutech/tihu-switch/-/builds)。同步出现延迟时，可从上方 GitHub 入口下载。
 
-固定名 `Tihu-Switch_x64-setup.exe` 是原签名安装器的逐字节副本，原版本文件和更新签名保留；别名校验独立保存在 `SHA256SUMS-downloads.txt`。上述大小/哈希仅对应验证快照，后续以当次正式 Release 为准。
+版本安装器与固定文件名 `Tihu-Switch_x64-setup.exe` 对应同一份内容。发行附件还包括更新签名、更新清单、两个校验文件、中文说明和 MIT 许可。GitHub 自动生成的 Source code 压缩包仅包含本分发仓库资料。请使用上方的 Windows 安装包。
 
-`codex/github-release-sync` 的每小时第 7、37 分钟定时任务已观测到真实成功，负责人 `cnb.dInoEWDGgGA`，两产品各自只操作本仓库。GitHub 匿名 API 曾间歇返回 403；失败会非零退出并记录日志，不提升不完整版本，下一周期继续检查。仅手动重新注册要求 Master，不代表 Developer 的既有定时任务没有运行。
-
-[构建记录](https://cnb.cool/duoutech/tihu-switch/-/builds)。后续正式发布必须生成固定名及独立校验文件，使用共享发布工具 prepare/publish/promote；不要仅手工补当前版本。维护者需合并发布工具 PR 后再从默认流程发布新版本；当前网站接入与安装器字节不依赖该合并。
+本项目保留 CC Switch 作者版权、MIT 许可和第三方署名。
