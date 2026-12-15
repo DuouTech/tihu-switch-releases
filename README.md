@@ -1,15 +1,29 @@
-# Tihu-Switch 官方发行
+# Tihu-Switch 官方下载
 
-当前正式版：[Tihu-Switch 1.0.2](https://github.com/DuouTech/tihu-switch-releases/releases/tag/v1.0.2)。下载 [Windows x64 当前用户级安装包](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.0.2/Tihu-Switch_1.0.2_x64-setup.exe)。
+**[Tihu-Switch 1.3.0](https://github.com/DuouTech/tihu-switch-releases/releases/tag/v1.3.0)** · Windows x64 · 当前用户安装
 
-安装包 SHA256：`0c04fc76cdaa25e4fd5adef31147758f604aeb3941045d4e58e7aabd49f7f0bc`。公开安装器及签名已经匿名下载核对，并通过独立 Tauri/minisign 验签；[stable 更新清单](https://raw.githubusercontent.com/DuouTech/tihu-switch-releases/main/channels/stable/latest.json)使用 Tihu 独立签名及发行源。安装器没有 Windows Authenticode 发布者证书签名，minisign 不等于 Authenticode。
+[国内下载（CNB）](https://cnb.cool/duoutech/tihu-switch/-/releases/latest/download/Tihu-Switch_x64-setup.exe) · [GitHub 下载](https://github.com/DuouTech/tihu-switch-releases/releases/latest/download/Tihu-Switch_x64-setup.exe) · [历史版本](https://github.com/DuouTech/tihu-switch-releases/releases)
 
-1.0.2 移除继承的赞助推荐、促销与返佣入口，保留鹈鹕快速配置、官方中立模板、自定义与已保存连接，以及 1.0.1 小票成果。共享核心选择性集成 CC Switch v4.0.25 的 Windows、路由兼容、Codex 与 Pi MCP 等修复，并非全量合并；没有新增数据库 schema。
+授权中心支持分组排序和隐藏。应用页可按渠道管理多份 CLI。本版还修复了旧数据库升级、Antigravity 登录、分支会话重复统计和连续保存配置的问题。
 
-Tihu 使用独立应用身份、`.tihu-switch` 资料目录和 `tihu-switch://` 协议，默认本地路由端口为 15723。与 Duou 共存时，接管同一个 Agent 前须先退出原路由或明确释放控制权；释放会保留原文件，不等于已恢复直连。启用新配置仍由用户明确操作。
+## 升级
 
-当前平台的网页免填授权保持关闭，尚未完成受支持环境下的完整验收。可使用已验证的手动路径：安装 Tihu → 选择 Agent → 填写平台地址和自己保存的 Key → 获取实际可用模型并检测 → 保存 → 明确启用。保存配置不会自动接管 Agent；连接检测可能产生调用费用。参见[平台接入指南](https://api.tihujianzhi.com/buy/keys#guide)。
+- 已安装的用户可以从「设置 → 关于」检查更新。手动升级前请退出本地路由，保持原安装目录，保留 `.tihu-switch` 资料。
+- Tihu-Switch 使用独立的数据目录、`tihu-switch://` 协议和默认路由端口 15723。两款产品共用一台电脑时，先退出或释放原有路由，再在另一款产品中启用对应配置。保存配置后仍需手动启用。
+- 通过「快速配置」接入时，先选择应用，填入平台地址和自己的 API Key，获取模型并检测。检测可能产生费用。保存后需手动启用。[平台接入指南](https://api.tihujianzhi.com/buy/keys#guide)
 
-本仓库仅提供安装包、更新清单、校验和、发布说明和必要许可。私有应用源码、用户配置和凭据不在本仓库；GitHub 自动生成的源码归档仅包含这个公开发行仓库。仅发布 Windows x64，测试候选不是日常安装包。
+## 核对安装包
 
-Tihu-Switch 与 Duou-Switch 共用一个固定核心，保留 CC Switch 的 MIT 许可、作者版权和第三方署名。
+上方的两个固定下载入口会随正式版更新。以下校验值对应 [Tihu-Switch_1.3.0_x64-setup.exe](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.3.0/Tihu-Switch_1.3.0_x64-setup.exe)，文件大小为 16,980,080 字节。
+
+`SHA256 922dbf71de38f3e0f139c95a19d4429e68467c6cf5d42d826944064d6d618b97`
+
+本版安装器和签名已通过公开下载核验。客户端使用独立的 Tauri 更新公钥和 [stable 清单](https://raw.githubusercontent.com/DuouTech/tihu-switch-releases/main/channels/stable/latest.json) 验签。安装器未附 Windows Authenticode 发布者证书。
+
+## 发行文件
+
+GitHub 是正式发行源，CNB 每 30 分钟检查新版本。[查看镜像任务](https://cnb.cool/duoutech/tihu-switch/-/builds)。同步出现延迟时，可从上方 GitHub 入口下载。
+
+版本安装器与固定文件名 `Tihu-Switch_x64-setup.exe` 对应同一份内容。发行附件还包括更新签名、更新清单、两个校验文件、中文说明和 MIT 许可。GitHub 自动生成的 Source code 压缩包仅包含本分发仓库资料。请使用上方的 Windows 安装包。
+
+本项目保留 CC Switch 作者版权、MIT 许可和第三方署名。
