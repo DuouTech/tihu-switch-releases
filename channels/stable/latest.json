@@ -1,13 +1,13 @@
 {
-  "version": "1.3.0",
-  "notes": "# Tihu-Switch 1.3.0 · Windows x64\n\n- **账号与额度**　授权中心可拖动排序、隐藏分组和恢复默认。兼容 Antigravity 新旧登录，托盘可查看 Claude Code 和 Claude Desktop 中绑定的 Codex 账号额度。\n- **安装管理**　按渠道查看安装方式。检测到多份 CLI 时，可为支持的工具指定应用内部使用的版本，不改终端 PATH。\n- **配置与启动**　修复快速修改设置时前一个选项被覆盖、旧路由表空值导致升级失败和静默启动隐藏导入窗口的问题。表单可同时提示多处错误，支持粘贴带模型列表的 OpenCode V1 配置。\n- **会话与用量**　修正 Antigravity 分支会话重复统计、Pi 请求耗时及部分模型别名的计价。侧栏进入会话默认查看全部应用，同仓同名技能会标明路径。\n- **模型兼容**　改进 Codex 模型列表缓存、音频附件、持续模式和网页搜索兼容，修复 Claude 重复拼接地址及部分 DeepSeek 多轮对话报错。\n\n适用于 Windows x64 当前用户。升级前请退出本地路由。新增配置仍需手动启用。用量金额为 API 等价估算，实际费用以服务方账单为准。\n\n[GitHub 下载](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.3.0/Tihu-Switch_1.3.0_x64-setup.exe) · [国内下载](https://cnb.cool/duoutech/tihu-switch/-/releases/download/v1.3.0/Tihu-Switch_1.3.0_x64-setup.exe)\n",
-  "pub_date": "2026-12-15T09:43:24.150Z",
+  "version": "1.4.0",
+  "notes": "# Tihu-Switch 1.4.0 · Windows x64\n\n- **长会话**　修复部分 Codex 会话压缩失败、工具运行中插话后无法继续对话的问题。优化持续模式的缓存复用，升级 Codex 后刷新模型能力。\n- **接口兼容**　Codex 和 Grok Build 可通过路由使用 Gemini 原生接口，Codex 聚合模式也支持。修复部分 MCP 工具参数和超时设置失效的问题。\n- **请求与用量**　连接中断且请求可能已送达时，避免底层自动重发。请求详情新增推理强度、Fast 和长上下文计价依据。DeepSeek 支持分时估算，固定价渠道可在高级选项中关闭。\n- **配置与应用**　编辑上下文时保护指令示例和合法的中文引号。改善 Windows 多份安装识别和检查更新。切换配置后，支持确认重启已识别的 Codex、Claude Desktop 或 Antigravity 桌面版。\n- **会话和额度**　支持读取新版 OpenClaw 会话。复制和导出跟随当前视图。在「设置 → 通用」中可选择在哪里显示额度消耗节奏。\n\n适用于 Windows x64 当前用户。升级前请退出本地路由。新增配置仍需手动启用。用量金额为本地估算，实际费用以服务方账单为准。\n\n[GitHub 下载](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.4.0/Tihu-Switch_1.4.0_x64-setup.exe) · [国内下载](https://cnb.cool/duoutech/tihu-switch/-/releases/download/v1.4.0/Tihu-Switch_1.4.0_x64-setup.exe)\n",
+  "pub_date": "2026-12-21T15:01:21.678Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.3.0/Tihu-Switch_1.3.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUUlxdGY0VFUyUFBCL2Q0THBTMVBzNnR3clJFWmt3STFmNmhKa3BYZjRpVXBnYy9IMkE3U1RvL0NqM2l1QjFkL0czdHhRc2FZSHhoWThWSnpIWDg1OXlPODBobzVQK1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3Nzk0CWZpbGU6VGlodS1Td2l0Y2hfMS4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCmhWYmNyZnh4T0NtYVhEdG9Qd1ZZM2xrWlg4VC9DM21JMnBmaHZrZGdsR0xkVmVlWW9TSDlHSm5Dc0FKbDQwdzhOWWZoSkt4RjJPWTZyell3c3lDYUN3PT0K",
-      "sha256": "922dbf71de38f3e0f139c95a19d4429e68467c6cf5d42d826944064d6d618b97",
-      "size": 16980080
+      "url": "https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.4.0/Tihu-Switch_1.4.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUUlxdGY0VFUyUEtCNDRZV0RaYlYwb0dNRmN5YjgzaG5kdExIQjJ3bms4MGYvUUxYa1A4Z3N4endmQ0pBcWJ0UEEyNEpQclZQL0dGTEZpVTEvWURvRlpjU3BVV2poYXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY1MjcxCWZpbGU6VGlodS1Td2l0Y2hfMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wCkFtS3JSZFZ5YU5xMzVnVWhVSG0vQ0xwK1JIaXZja1o0SmJnNm15Q2dDNmYxVEJwdzlTYk5Dbjg1S3JpdER3UlZRUVFyZkcxWDFlSHN5VXpRbStqOURnPT0K",
+      "sha256": "8a428dea591f2f2644a5a46b9ee56ba2ac958552923c6c7a6692fa361d606ed0",
+      "size": 17207672
     }
   }
 }
