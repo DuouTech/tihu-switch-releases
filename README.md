@@ -1,10 +1,10 @@
 # Tihu-Switch 官方下载
 
-**[Tihu-Switch 1.3.0](https://github.com/DuouTech/tihu-switch-releases/releases/tag/v1.3.0)** · Windows x64 · 当前用户安装
+**[Tihu-Switch 1.4.0](https://github.com/DuouTech/tihu-switch-releases/releases/tag/v1.4.0)** · Windows x64 · 当前用户安装
 
 [国内下载（CNB）](https://cnb.cool/duoutech/tihu-switch/-/releases/latest/download/Tihu-Switch_x64-setup.exe) · [GitHub 下载](https://github.com/DuouTech/tihu-switch-releases/releases/latest/download/Tihu-Switch_x64-setup.exe) · [历史版本](https://github.com/DuouTech/tihu-switch-releases/releases)
 
-授权中心支持分组排序和隐藏。应用页可按渠道管理多份 CLI。本版还修复了旧数据库升级、Antigravity 登录、分支会话重复统计和连续保存配置的问题。
+修复了部分 Codex 长会话无法继续和断线后请求可能重复发送的问题。Codex、Grok Build 可通过路由使用 Gemini 原生接口。用量详情显示推理强度和计价依据，支持 DeepSeek 峰谷估算。
 
 ## 升级
 
@@ -14,9 +14,9 @@
 
 ## 核对安装包
 
-上方的两个固定下载入口会随正式版更新。以下校验值对应 [Tihu-Switch_1.3.0_x64-setup.exe](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.3.0/Tihu-Switch_1.3.0_x64-setup.exe)，文件大小为 16,980,080 字节。
+上方的两个固定下载入口会随正式版更新。以下校验值对应 [Tihu-Switch_1.4.0_x64-setup.exe](https://github.com/DuouTech/tihu-switch-releases/releases/download/v1.4.0/Tihu-Switch_1.4.0_x64-setup.exe)，文件大小为 17,207,672 字节。
 
-`SHA256 922dbf71de38f3e0f139c95a19d4429e68467c6cf5d42d826944064d6d618b97`
+`SHA256 8a428dea591f2f2644a5a46b9ee56ba2ac958552923c6c7a6692fa361d606ed0`
 
 本版安装器和签名已通过公开下载核验。客户端使用独立的 Tauri 更新公钥和 [stable 清单](https://raw.githubusercontent.com/DuouTech/tihu-switch-releases/main/channels/stable/latest.json) 验签。安装器未附 Windows Authenticode 发布者证书。
 
